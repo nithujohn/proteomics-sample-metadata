@@ -39322,19 +39322,15 @@
   "combination_rules": {
     "mutually_exclusive": [
       [
-        "affinity-proteomics",
-        "ms-proteomics"
-      ],
-      [
-        "affinity-proteomics",
-        "ms-metabolomics",
-        "ms-proteomics"
-      ],
-      [
         "human",
         "invertebrates",
         "plants",
         "vertebrates"
+      ],
+      [
+        "human-gut",
+        "soil",
+        "water"
       ],
       [
         "human",
@@ -39344,9 +39340,13 @@
         "vertebrates"
       ],
       [
-        "human-gut",
-        "soil",
-        "water"
+        "affinity-proteomics",
+        "ms-metabolomics",
+        "ms-proteomics"
+      ],
+      [
+        "affinity-proteomics",
+        "ms-proteomics"
       ]
     ],
     "requires": {
