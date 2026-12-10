@@ -39324,6 +39324,7 @@
       [
         "human",
         "invertebrates",
+        "metaproteomics",
         "plants",
         "vertebrates"
       ],
@@ -39333,11 +39334,8 @@
         "water"
       ],
       [
-        "human",
-        "invertebrates",
-        "metaproteomics",
-        "plants",
-        "vertebrates"
+        "affinity-proteomics",
+        "ms-proteomics"
       ],
       [
         "affinity-proteomics",
@@ -39345,8 +39343,10 @@
         "ms-proteomics"
       ],
       [
-        "affinity-proteomics",
-        "ms-proteomics"
+        "human",
+        "invertebrates",
+        "plants",
+        "vertebrates"
       ]
     ],
     "requires": {
