@@ -39327,11 +39327,6 @@
         "ms-proteomics"
       ],
       [
-        "human-gut",
-        "soil",
-        "water"
-      ],
-      [
         "human",
         "invertebrates",
         "plants",
@@ -39340,6 +39335,11 @@
       [
         "affinity-proteomics",
         "ms-proteomics"
+      ],
+      [
+        "human-gut",
+        "soil",
+        "water"
       ],
       [
         "human",
